@@ -7,7 +7,7 @@ Ans - > List component will use to list item in order user can represent given d
 
 2. ->What problems / warnings are there with code?
 
- "<ul></ul>" is not present in code because of which code will throw error
+ "<ul</ul" is not present in code because of which code will throw error
 
 
 
