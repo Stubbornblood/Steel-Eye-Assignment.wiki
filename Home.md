@@ -1,6 +1,6 @@
 1. - >Explain what the simple List component does.
 
-Ans - > List component will use to list item in order user can represent given data with dot's or numbers or alphabets using list component to generate list in tract we will traverse the column element using map() code to component then assign to a list otem finally display the list on web by putting it along with <ul>&</ul> component
+Ans - > List component will use to list item in order user can represent given data with dot's or numbers or alphabets using list component to generate list in tract we will traverse the column element using map() code to component then assign to a list otem finally display the list on web by putting it along with <ul&</ul component
 
 
 
